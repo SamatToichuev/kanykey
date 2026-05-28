@@ -1,0 +1,12 @@
+/node_modules
+/.expo
+/.expo-shared
+/dist
+/.vscode
+/.idea
+/.DS_Store
+*.log
+*.lock
+*.tmp
+*.env
+*.next
