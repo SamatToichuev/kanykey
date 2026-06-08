@@ -10,3 +10,4 @@
 *.tmp
 *.env
 *.next
+*.env.local
