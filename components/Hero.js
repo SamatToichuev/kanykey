@@ -27,11 +27,12 @@ export default function Hero({onOpen}){
       <div className="absolute inset-0 grain" />
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(246,214,218,0.24),_transparent_40%),radial-gradient(circle_at_bottom_right,_rgba(243,230,223,0.24),_transparent_24%)]" />
 
-      <motion.div initial={{opacity:0, y:22, scale:0.98}} animate={{opacity:1, y:0, scale:1}} transition={{duration:1, ease:'easeOut'}} className="relative z-10 max-w-2xl text-center px-6">
+      <motion.div initial={{opacity:0, y:22, scale:0.98}} animate={{opacity:1, y:0, scale:1}} transition={{duration:1, ease:'easeOut'}} className="relative z-10 max-w-xl text-center px-6">
         <p className="text-sm uppercase tracking-[0.35em] text-muted mb-6">Для Каныкей</p>
-        <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-serif font-normal leading-tight text-softText mb-6">Некоторые люди появляются неожиданно.
-          <span className="block mt-3">И почему-то остаются в голове дольше остальных.</span>
-        </h1>
+        <div className="section-card rounded-[28px] px-6 py-8 sm:px-10 sm:py-10 mb-8">
+          <p className="font-sans text-sm sm:text-base leading-relaxed text-softText/90 mb-4">Мне всегда казалось, что красивые люди — это не только про внешность. Иногда это про энергию. Про то, как человек остается у тебя в мыслях даже после коротких разговоров.</p>
+          <p className="font-serif text-lg sm:text-xl text-softText">И мне захотелось пригласить тебя на свидание.</p>
+        </div>
         <p className="text-base sm:text-lg max-w-xl mx-auto mb-8">
           <span className="inline-block bg-white/70 text-softText/90 px-4 py-2 rounded-full backdrop-blur-sm">
             У меня есть один вопрос к тебе.

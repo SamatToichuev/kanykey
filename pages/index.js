@@ -1,7 +1,6 @@
 import Head from 'next/head'
 import { useRef } from 'react'
 import Hero from '../components/Hero'
-import PersonalSection from '../components/PersonalSection'
 import FinalSection from '../components/FinalSection'
 
 export default function Home(){
@@ -21,7 +20,6 @@ export default function Home(){
       <main className="min-h-screen text-softText">
         <Hero onOpen={handleOpen} />
         <div ref={secondRef}>
-          <PersonalSection />
           <FinalSection />
         </div>
       </main>
