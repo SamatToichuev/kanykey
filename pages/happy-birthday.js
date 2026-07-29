@@ -5,7 +5,7 @@ import VideoSection from '../components/VideoSection'
 
 const BIRTHDAY_MONTH = 6 // июль (0-indexed)
 const BIRTHDAY_DAY = 30
-const PREVIEW_MODE = true
+const PREVIEW_MODE = false
 
 export default function HappyBirthday() {
   const [isBirthday, setIsBirthday] = useState(PREVIEW_MODE)
